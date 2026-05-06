@@ -1,0 +1,73 @@
+.product-form-page {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.product-form-page h1 {
+  font-size: 34px;
+  margin-bottom: 35px;
+  color: var(--text);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.product-form-page .form-group {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-form-page label {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.product-form-page input[type="text"],
+.product-form-page input[type="number"] {
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  font-size: 15px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  background: rgb(255 255 255 / 0.75);
+  box-shadow: var(--shadow-sm);
+  color: var(--text);
+}
+
+.product-form-page input:focus {
+  border-color: var(--primary);
+  background: var(--surface);
+  box-shadow: 0 0 0 4px var(--ring), var(--shadow-sm);
+}
+
+.error-msg {
+  color: var(--danger);
+  font-size: 13px;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  box-shadow: var(--shadow-sm);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}

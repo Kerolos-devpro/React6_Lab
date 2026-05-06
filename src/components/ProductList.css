@@ -1,0 +1,131 @@
+.product-list-page {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.product-list-page h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: var(--text);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.product-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 20px;
+}
+
+.search-bar {
+  padding: 12px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  font-size: 14px;
+  width: 320px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: rgb(255 255 255 / 0.75);
+  box-shadow: var(--shadow-sm);
+  color: var(--text);
+}
+
+.search-bar:focus {
+  border-color: var(--primary);
+  background: var(--surface);
+  box-shadow: 0 0 0 4px var(--ring), var(--shadow-sm);
+}
+
+.add-btn {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+}
+
+.add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--surface);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.product-table th {
+  background: var(--surface-2);
+  text-align: left;
+  padding: 18px;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--muted);
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border-2);
+}
+
+.product-table td {
+  padding: 16px;
+  font-size: 14px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border-2);
+}
+
+.product-table tr:hover {
+  background: rgb(var(--primary-rgb) / 0.035);
+}
+
+.actions-cell {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.action-icon {
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+}
+
+.edit-icon {
+  background: rgb(var(--accent-rgb) / 0.12);
+  color: var(--accent);
+}
+.view-icon {
+  background: rgb(var(--primary-rgb) / 0.12);
+  color: var(--primary);
+}
+.delete-icon {
+  background: rgb(var(--danger-rgb) / 0.12);
+  color: var(--danger);
+}
+
+.action-icon:hover {
+  transform: scale(1.15);
+}
